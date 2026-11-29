@@ -26,7 +26,7 @@ Future<void> main() async {
       title: 'Gabriel Palmisano',
       lang: 'en',
       meta: {
-        'theme-color': '#F8F8FC',
+        'theme-color': '#F8F9F7',
         'author': 'Gabriel Palmisano',
       },
       head: [
